@@ -9,7 +9,7 @@ var map = new ol.Map({
 });
 
 //initial view - epsg:3857 coordinates if not "Match project CRS"
-map.getView().fit([12409988.734495, -871438.036977, 12429827.494812, -861283.751227], map.getSize());
+map.getView().fit([12407564.946848, -868129.507448, 12427402.122284, -857977.659455], map.getSize());
 
 ////small screen definition
     var hasTouchScreen = map.getViewport().classList.contains('ol-touch');
